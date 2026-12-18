@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КіноПошук</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <h1>🎬 КіноПошук</h1>
+
+            <div class="search">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Введи назву фільму..."
+                >
+                <button id="searchButton">Пошук</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 id="sectionTitle">Популярні фільми та серіали</h2>
+
+        <p id="status">Завантаження...</p>
+
+        <div class="movies" id="movies"></div>
+    </main>
+
+    <footer>
+        <p>КіноПошук © 2026 | Створено за допомогою JavaScript Fetch API</p>
+    </footer>
+
+</body>
+</html>
